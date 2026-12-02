@@ -1,25 +1,31 @@
 # Signal Desk — Daily Brief
 
-_Generated 2026-12-01 04:02 UTC · window: last 48h · 12 roster items_
+_Generated 2026-12-02 11:55 UTC · window: last 48h · 18 roster items_
 
 ## From the roster
 
 ### Trust & Safety
 
+- **Mike Masnick** · Dec 02 — [Valve Cancels Steam Next Fest Due To Overwhelming AI Slop Game Submissions](https://www.techdirt.com/2026/12/01/valve-cancels-steam-next-fest-due-to-overwhelming-ai-slop-game-submissions/)
+- **Mike Masnick** · Dec 01 — [The Justice Department Wants To Give Patent Trolls More Power](https://www.techdirt.com/2026/12/01/the-justice-department-wants-to-give-patent-trolls-more-power/)
+- **Mike Masnick** · Dec 01 — [Kilmar Abrego Garcia Saga Finally Ends With Self-Deportation To Spain](https://www.techdirt.com/2026/12/01/kilmar-abrego-garcia-saga-finally-ends-with-self-deportation-to-spain/)
+- **Mike Masnick** · Dec 01 — [Support Techdirt’s Uncompromising Coverage, Celebrate Our 30th Anniversary, And Get Our Second Ever Commemorative Coin](https://www.techdirt.com/2026/12/01/support-techdirts-uncompromising-coverage-celebrate-our-30th-anniversary-and-get-our-second-ever-commemorative-coin/)
+- **Mike Masnick** · Dec 01 — [Judge Shuts Down Brendan Carr’s Harassment Of ABC/Disney, For Now](https://www.techdirt.com/2026/12/01/judge-shuts-down-brendan-carrs-harassment-of-abc-disney-for-now/)
+- **Mike Masnick** · Dec 01 — [Infant Hep B Vaccinations Are Down 15% Since Only A Few Years Ago](https://www.techdirt.com/2026/11/30/infant-hep-b-vaccinations-are-down-15-since-only-a-few-years-ago/)
 - **Mike Masnick** · Nov 30 — [The USAID Files: Same Twitter Files Playbook, Same Cast, Much Higher Stakes](https://www.techdirt.com/2026/11/30/the-usaid-files-same-twitter-files-playbook-same-cast-much-higher-stakes/)
 - **Mike Masnick** · Nov 30 — [The Art Of Misreading The USAID Files (And The Work Needed To Debunk The Lies)](https://www.techdirt.com/2026/11/30/the-art-of-misreading-the-usaid-files-and-the-work-needed-to-debunk-the-lies/)
 - **Mike Masnick** · Nov 30 — [I Read All 248 USAID Files. They Show An Agency Bending Over Backwards To Avoid Censorship.](https://www.techdirt.com/2026/11/30/i-read-all-248-usaid-files-they-show-an-agency-bending-over-backwards-to-avoid-censorship/)
 - **Mike Masnick** · Nov 30 — [Daily Deal: Cyber Week Deals](https://www.techdirt.com/2026/11/30/daily-deal-cyber-week-deals/)
-- **Mike Masnick** · Nov 30 — [Trump Celebrates Thanksgiving With Another ‘Racist Uncle’ Social Media Rant](https://www.techdirt.com/2026/11/30/trump-celebrates-thanksgiving-with-another-racist-uncle-social-media-rant/)
-- **Mike Masnick** · Nov 30 — [SpaceX, Starlink Tweak Infrastructure Bill Subsidy Grift After States Fight Back](https://www.techdirt.com/2026/11/30/spacex-starlink-tweak-infrastructure-bill-subsidy-grift-after-states-fight-back/)
-- **Troy Hunt** · Nov 30 — [Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis](https://www.troyhunt.com/weekly-update-532/)
-- **Mike Masnick** · Nov 29 — [Funniest/Most Insightful Comments Of The Week At Techdirt](https://www.techdirt.com/2026/11/29/funniest-most-insightful-comments-of-the-week-at-techdirt-236/)
 
 ### AI Security & Red Team
 
+- **Simon Willison** · Dec 01 — [Large CSV imports in Datasette (Datasette Advent Day 1)](https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/)
+- **Simon Willison** · Dec 01 — [datasette 1.0a46](https://simonwillison.net/2026/Dec/1/datasette-2/)
+- **Simon Willison** · Dec 01 — [ty 1.0](https://simonwillison.net/2026/Dec/1/ty/)
+- **Simon Willison** · Dec 01 — [AT Protocol: The Spaces Public Beta is Now Live](https://simonwillison.net/2026/Dec/1/at-protocol-spaces/)
+- **Simon Willison** · Dec 01 — [Quoting Josh Dunsterville](https://simonwillison.net/2026/Dec/1/josh-dunsterville/)
+- **Simon Willison** · Dec 01 — [datasette 1.0a45](https://simonwillison.net/2026/Dec/1/datasette/)
 - **Simon Willison** · Nov 30 — [Week Progress](https://simonwillison.net/2026/Nov/30/week-progress/)
-- **Simon Willison** · Nov 29 — [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast/)
-- **Simon Willison** · Nov 29 — [sqlite-utils 4.2.2](https://simonwillison.net/2026/Nov/29/sqlite-utils/)
 
 ### Fraud & Payments
 
