@@ -1,31 +1,38 @@
 # Signal Desk — Daily Brief
 
-_Generated 2026-12-09 00:14 UTC · window: last 48h · 18 roster items_
+_Generated 2026-12-10 04:25 UTC · window: last 48h · 22 roster items_
 
 ## From the roster
 
 ### Trust & Safety
 
+- **Mike Masnick** · Dec 10 — [Mariah Carey Wins Attorney’s Fees After Winning Silly ‘All I Want For Christmas’ Copyright Suit](https://www.techdirt.com/2026/12/09/mariah-carey-wins-attorneys-fees-after-winning-silly-all-i-want-for-christmas-copyright-suit/)
+- **Mike Masnick** · Dec 09 — [The UN, Mozilla, EFF, Citizen Lab, And Even Meta Warn Canada’s C-22 Will Break Encryption. The Senate Overwhelmingly Passes It Anyway.](https://www.techdirt.com/2026/12/09/the-un-mozilla-eff-citizen-lab-and-even-meta-warn-canadas-c-22-will-break-encryption-the-senate-overwhelmingly-passes-it-anyway/)
+- **Mike Masnick** · Dec 09 — [Techdirt Podcast Episode 456: The USAID Files Nothingburger](https://www.techdirt.com/2026/12/09/techdirt-podcast-episode-456-the-usaid-files-nothingburger/)
+- **Mike Masnick** · Dec 09 — [House Tries To Hand The Copyright Office To The White House Via Must-Pass Funding Bill](https://www.techdirt.com/2026/12/09/house-tries-to-hand-the-copyright-office-to-the-white-house-via-must-pass-funding-bill/)
+- **Mike Masnick** · Dec 09 — [Daily Deal: MOGICS Power Bagel Travel Power Strip](https://www.techdirt.com/2026/12/09/daily-deal-mogics-power-bagel-travel-power-strip-3/)
+- **Mike Masnick** · Dec 09 — [ICE Officers Are Threatening To Arrest Cops For Not Helping Them Arrest Migrants](https://www.techdirt.com/2026/12/09/ice-officers-are-threatening-to-arrest-cops-for-not-helping-them-arrest-migrants/)
+- **Mike Masnick** · Dec 09 — [Elon Musk Fails To Bury His Failing Tesla/Optimus Memestock Bullshit Deep Within SpaceX](https://www.techdirt.com/2026/12/09/elon-musk-fails-to-bury-his-failing-tesla-optimum-memestock-bullshit-deep-within-spacex/)
+- **Mike Masnick** · Dec 09 — [Ryan Cohen’s eBay Sale Of The ‘Game Informer Vault’ Capped By eBay As Former Staff Start Speaking Up](https://www.techdirt.com/2026/12/08/ryan-cohens-ebay-sale-of-the-game-informer-vault-capped-by-ebay-as-former-staff-start-speaking-up/)
 - **Mike Masnick** · Dec 08 — [DOJ Now Redirecting Tons Of Lawyers To Clean Up The Legal Crisis The DHS Has Created](https://www.techdirt.com/2026/12/08/doj-now-redirecting-tons-of-lawyers-to-clean-up-the-legal-crisis-the-dhs-has-created/)
 - **Mike Masnick** · Dec 08 — [Congress Is Once Again Using The NDAA To Pass A Bad Internet Law. This Time It’s STOP CSAM.](https://www.techdirt.com/2026/12/08/congress-is-once-again-using-the-ndaa-to-pass-a-bad-internet-law-this-time-its-stop-csam/)
-- **Mike Masnick** · Dec 08 — [Trump DOJ Pick Still Getting Lit Up By Judges For His Vindictive Prosecutions Of Anti-ICE Protesters](https://www.techdirt.com/2026/12/08/trump-doj-pick-still-getting-lit-up-by-judges-for-his-vindictive-prosecutions-of-anti-ice-protesters/)
-- **Mike Masnick** · Dec 08 — [Daily Deal: The Ultimate Electric Circuits Engineer Course Bundle](https://www.techdirt.com/2026/12/08/daily-deal-the-ultimate-electric-circuits-engineer-course-bundle-2/)
-- **Mike Masnick** · Dec 08 — [Judge Temporarily Blocks USAID Files; Now The Conspiracy Theorists Have Their Cover-Up](https://www.techdirt.com/2026/12/08/judge-temporarily-blocks-usaid-files-now-the-conspiracy-theorists-have-their-cover-up/)
-- **Mike Masnick** · Dec 08 — [Trump FCC Rubber Stamps Elon Musk’s Fake Plan For 1 Million Space Data Centers](https://www.techdirt.com/2026/12/08/trump-fcc-rubber-stamps-elon-musks-fake-plan-for-1-million-space-data-centers/)
 - **Troy Hunt** · Dec 08 — [Weekly Update 533: The LifeStance Breach](https://www.troyhunt.com/weekly-update-533/)
-- **Mike Masnick** · Dec 08 — [Alligator Festival Gets C&D From Trademark Bully That Makes Amphibious Vehicles](https://www.techdirt.com/2026/12/07/alligator-festival-gets-cd-from-trademark-bully-that-makes-amphibious-vehicles/)
-- **Mike Masnick** · Dec 07 — [The Paramount-Warner Brothers Deal Could Usher In Another Age Of Lost Media](https://www.techdirt.com/2026/12/07/the-paramount-warner-brothers-deal-could-usher-in-another-age-of-lost-media/)
-- **Mike Masnick** · Dec 07 — [USAID’s Actual Reaction To The GDI Pitch MAGA Media Keeps Hyping: ‘Meh’](https://www.techdirt.com/2026/12/07/usaids-actual-reaction-to-the-gdi-pitch-maga-media-keeps-hyping-meh/)
-- **Mike Masnick** · Dec 07 — [DOJ Dumps Minnesota ICE Protester Cases Ex-AG Pam Bondi Bragged About On Social Media](https://www.techdirt.com/2026/12/07/doj-dumps-minnesota-ice-protester-cases-ex-ag-pam-bondi-bragged-about-on-social-media/)
 
 ### AI Security & Red Team
 
+- **Simon Willison** · Dec 10 — [PSF Fundraiser campaign for 2026](https://simonwillison.net/2026/Dec/10/donate/)
+- **Simon Willison** · Dec 09 — [Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)](https://simonwillison.net/2026/Dec/9/running-local-llms/)
+- **Simon Willison** · Dec 09 — [datasette-llama-server-mac 1.1.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/)
+- **Simon Willison** · Dec 09 — [datasette-llama-server 0.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server/)
+- **Simon Willison** · Dec 09 — [datasette 1.0a48](https://simonwillison.net/2026/Dec/9/datasette/)
+- **Simon Willison** · Dec 09 — [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](https://simonwillison.net/2026/Dec/9/dbshare-town/)
+- **Simon Willison** · Dec 08 — [The Datasette JSON API (Datasette Advent Day 8)](https://simonwillison.net/2026/Dec/8/the-datasette-json-api/)
 - **Simon Willison** · Dec 08 — [Earshot: speech to text that stays on your device](https://simonwillison.net/2026/Dec/8/earshot/)
 - **Simon Willison** · Dec 08 — [Quoting Anthropic](https://simonwillison.net/2026/Dec/8/anthropic/)
-- **Simon Willison** · Dec 07 — [The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/)
-- **Simon Willison** · Dec 07 — [A web app for running live transcription through Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/)
-- **Simon Willison** · Dec 07 — [datasette-llm 0.3a0](https://simonwillison.net/2026/Dec/7/datasette-llm-2/)
-- **Simon Willison** · Dec 07 — [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/)
+
+### Fraud & Payments
+
+- **Brian Krebs** · Dec 09 — [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 
 ### Cyber Threat Intel
 
